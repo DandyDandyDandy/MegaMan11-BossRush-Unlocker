@@ -1,0 +1,8 @@
+# Reverse-engineering toolchain (Ghidra, JDK, node)
+.tools/
+# Game executable, decompiler output, save backups
+analysis/
+# Packaged copies of dist/
+MegaMan11-BossRush-Unlocker/
+*.zip
+bossrush_mod.log
